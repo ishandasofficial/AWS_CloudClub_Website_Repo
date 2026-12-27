@@ -14,4 +14,4 @@ The website includes:
 
 📝 Blogs
 
-📩 Contact Page
+📩 Contacts Page
